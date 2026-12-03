@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Casas de Hogwarts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Personagens de Harry Potter</h1>
+        <div class="filtros">
+            <button onclick="filtrarCasa('all')">Todos</button>
+            <button onclick="filtrarCasa('Gryffindor')">Grifinória</button>
+            <button onclick="filtrarCasa('Slytherin')">Sonserina</button>
+            <button onclick="filtrarCasa('Ravenclaw')">Corvinal</button>
+            <button onclick="filtrarCasa('Hufflepuff')">Lufa-Lufa</button>
+        </div>
+    </header>
+    <main id="container-hp" class="grid"></main>
+    <script src="script.js"></script>
+</body>
+</html>
